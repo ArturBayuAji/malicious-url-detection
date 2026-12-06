@@ -41,3 +41,29 @@ tmp/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Local dataset and generated data (keep data files out of Git)
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Personal visualization notebook
+/data-visualization.ipynb
+
+# Generated model artifacts
+/artifacts/models/*
+!/artifacts/models/.gitkeep
+
+
+# Local-only dataset exploration notebooks
+/notebooks/01_dataset_audit.ipynb
+/notebooks/02_dataset_comparison.ipynb
